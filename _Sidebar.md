@@ -1,6 +1,5 @@
 # Pages
 
-- [Home](Home)
 - [Getting Started](Getting-Started)
   - [Project Overview & Architecture](Getting-Started#iii-project-overview--architecture)
   - [Goals & Vision (The "Why")](Getting-Started#1-goals--vision-the-why)
