@@ -1,7 +1,3 @@
-Okay, I understand completely now. You want the raw Markdown text for the "Project Overview & Architecture" section, exactly like the example you provided for the Welcome page, so you can copy and paste it directly.
-
-Here it is:
-
 ## III. Project Overview & Architecture
 
 This section provides a high-level understanding of the SafeMinds AI project, its goals, technical foundations, and design philosophy.
